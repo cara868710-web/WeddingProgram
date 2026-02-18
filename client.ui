@@ -1,0 +1,481 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Form</class>
+ <widget class="QWidget" name="Form">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>378</width>
+    <height>436</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>378</width>
+    <height>436</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>ភ្ញៀវ</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">background-color: rgb(232, 238, 241);</string>
+  </property>
+  <widget class="QFrame" name="frame">
+   <property name="geometry">
+    <rect>
+     <x>14</x>
+     <y>14</y>
+     <width>351</width>
+     <height>411</height>
+    </rect>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>351</width>
+     <height>411</height>
+    </size>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>13</pointsize>
+     <italic>false</italic>
+     <bold>false</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QFrame {
+	background-color: rgb(242, 242, 242);
+    border: 2px solid blue;
+    border-radius: 5px;
+}</string>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::StyledPanel</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+   <widget class="QPushButton" name="btndelete">
+    <property name="geometry">
+     <rect>
+      <x>195</x>
+      <y>340</y>
+      <width>113</width>
+      <height>43</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>13</pointsize>
+      <italic>false</italic>
+      <bold>false</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+	font: 12pt &quot;Khmer OS Siemreap&quot;;
+	
+	background-color: rgb(255, 255, 127);
+	
+	
+	color: rgb(0, 0, 0);
+    border-radius: 5px;
+	font: 13pt &quot;Khmer OS Siemreap&quot;;
+    border : 0.5px solid rgb(0, 0, 0);
+}
+
+QPushButton:hover {
+   
+	background-color: rgb(100, 255, 190);
+}
+
+QPushButton:pressed {
+    background-color: #15803d;
+}</string>
+    </property>
+    <property name="text">
+     <string>លុបឈ្មោះភ្ញៀវ</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="ttname">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>68</y>
+      <width>81</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>13</pointsize>
+      <italic>false</italic>
+      <bold>false</bold>
+      <kerning>true</kerning>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel {
+	font: 13pt &quot;Khmer OS Siemreap&quot;;
+    color: rgb(0, 0, 0);
+    border: none;
+}</string>
+    </property>
+    <property name="lineWidth">
+     <number>0</number>
+    </property>
+    <property name="midLineWidth">
+     <number>0</number>
+    </property>
+    <property name="text">
+     <string>ឈ្មោះភ្ញៀវ</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="ttkhmer">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>119</y>
+      <width>71</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>13</pointsize>
+      <italic>false</italic>
+      <bold>false</bold>
+      <kerning>true</kerning>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel {
+	font: 13pt &quot;Khmer OS Siemreap&quot;;
+    color: rgb(0, 0, 0);
+    border: none;
+}</string>
+    </property>
+    <property name="lineWidth">
+     <number>0</number>
+    </property>
+    <property name="midLineWidth">
+     <number>0</number>
+    </property>
+    <property name="text">
+     <string>លុយខ្មែរ</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="ttdollar">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>173</y>
+      <width>81</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>13</pointsize>
+      <italic>false</italic>
+      <bold>false</bold>
+      <kerning>true</kerning>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel {
+	font: 13pt &quot;Khmer OS Siemreap&quot;;
+    color: rgb(0, 0, 0);
+    border: none;
+}</string>
+    </property>
+    <property name="lineWidth">
+     <number>0</number>
+    </property>
+    <property name="midLineWidth">
+     <number>0</number>
+    </property>
+    <property name="text">
+     <string>លុយដុល្លា</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="ttaddress">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>225</y>
+      <width>71</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>13</pointsize>
+      <italic>false</italic>
+      <bold>false</bold>
+      <kerning>true</kerning>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel {
+	font: 13pt &quot;Khmer OS Siemreap&quot;;
+    color: rgb(0, 0, 0);
+    border: none;
+}</string>
+    </property>
+    <property name="lineWidth">
+     <number>0</number>
+    </property>
+    <property name="midLineWidth">
+     <number>0</number>
+    </property>
+    <property name="text">
+     <string>ទីលំនៅ</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="ttother">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>279</y>
+      <width>71</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>13</pointsize>
+      <italic>false</italic>
+      <bold>false</bold>
+      <kerning>true</kerning>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel {
+	font: 13pt &quot;Khmer OS Siemreap&quot;;
+    color: rgb(0, 0, 0);
+    border: none;
+}</string>
+    </property>
+    <property name="lineWidth">
+     <number>0</number>
+    </property>
+    <property name="midLineWidth">
+     <number>0</number>
+    </property>
+    <property name="text">
+     <string>ផ្សេងៗ</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="ckhmer">
+    <property name="geometry">
+     <rect>
+      <x>99</x>
+      <y>120</y>
+      <width>213</width>
+      <height>42</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>13</pointsize>
+      <italic>false</italic>
+      <bold>false</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLineEdit {	
+	color: rgb(0, 0, 232);
+    font: 13pt &quot;Khmer OS Siemreap&quot;;
+	background-color: rgb(255, 255, 255);
+}
+QLineEdit:focus {  
+	background-color: rgb(255, 254, 246);
+    border-radius: 2px ;
+    border : 1px solid rgb(199, 199, 199);
+}</string>
+    </property>
+    <property name="cursorPosition">
+     <number>0</number>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="cdollar">
+    <property name="geometry">
+     <rect>
+      <x>99</x>
+      <y>173</y>
+      <width>213</width>
+      <height>42</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>13</pointsize>
+      <italic>false</italic>
+      <bold>false</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLineEdit {	
+	color: rgb(0, 0, 232);
+    font: 13pt &quot;Khmer OS Siemreap&quot;;
+	background-color: rgb(255, 255, 255);
+}
+QLineEdit:focus {  
+	background-color: rgb(255, 254, 246);
+    border-radius: 2px ;
+    border : 1px solid rgb(199, 199, 199);
+}</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="caddress">
+    <property name="geometry">
+     <rect>
+      <x>99</x>
+      <y>225</y>
+      <width>213</width>
+      <height>42</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>13</pointsize>
+      <italic>false</italic>
+      <bold>false</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLineEdit {	
+	color: rgb(0, 0, 232);
+    font: 13pt &quot;Khmer OS Siemreap&quot;;
+	background-color: rgb(255, 255, 255);
+}
+QLineEdit:focus {  
+	background-color: rgb(255, 254, 246);
+    border-radius: 2px ;
+    border : 1px solid rgb(199, 199, 199);
+}</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="cother">
+    <property name="geometry">
+     <rect>
+      <x>99</x>
+      <y>279</y>
+      <width>213</width>
+      <height>42</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>13</pointsize>
+      <italic>false</italic>
+      <bold>false</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLineEdit {	
+	color: rgb(0, 0, 232);
+    font: 13pt &quot;Khmer OS Siemreap&quot;;
+	background-color: rgb(255, 255, 255);
+}
+QLineEdit:focus {  
+	background-color: rgb(255, 254, 246);
+    border-radius: 2px ;
+    border : 1px solid rgb(199, 199, 199);
+}</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btnupdate">
+    <property name="geometry">
+     <rect>
+      <x>100</x>
+      <y>340</y>
+      <width>88</width>
+      <height>43</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>13</pointsize>
+      <italic>false</italic>
+      <bold>false</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+	font: 12pt &quot;Khmer OS Siemreap&quot;;
+	background-color: rgb(255, 184, 255);
+	color: rgb(250, 250, 250);
+	color: rgb(0, 0, 0);
+    border-radius: 5px;
+	font: 13pt &quot;Khmer OS Siemreap&quot;;
+    border : 0.5px solid rgb(0, 0, 0);
+}
+
+QPushButton:hover {
+    
+	background-color: rgb(85, 255, 127);
+}
+
+QPushButton:pressed {
+    background-color: #15803d;
+}</string>
+    </property>
+    <property name="text">
+     <string>កែប្រែ</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_7">
+    <property name="geometry">
+     <rect>
+      <x>81</x>
+      <y>13</y>
+      <width>201</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>14</pointsize>
+      <italic>false</italic>
+      <bold>false</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: rgb(170, 0, 255);
+gridline-color: rgb(85, 170, 127);
+font: 14pt &quot;Khmer OS Muol Light&quot;;
+border: none;
+background-color: none;
+</string>
+    </property>
+    <property name="text">
+     <string>កែប្រែពត៌មានភ្ញៀវ</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+   <widget class="QComboBox" name="listname">
+    <property name="geometry">
+     <rect>
+      <x>100</x>
+      <y>70</y>
+      <width>211</width>
+      <height>42</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">	color: rgb(0, 0, 232);
+    font: 13pt &quot;Khmer OS Siemreap&quot;;
+	background-color: rgb(255, 255, 255);</string>
+    </property>
+   </widget>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

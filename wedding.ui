@@ -1,0 +1,387 @@
+      <x>81</x>
+      <y>13</y>
+      <width>201</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>14</pointsize>
+      <italic>false</italic>
+      <bold>false</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: rgb(214, 0, 0);
+gridline-color: rgb(85, 170, 127);
+font: 14pt &quot;Khmer OS Muol Light&quot;;
+border: none;
+background-color: none;
+</string>
+    </property>
+    <property name="text">
+     <string>បញ្ចូលពត៌មានភ្ញៀវ</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+   <widget class="QLabel" name="qrkhmer">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>414</y>
+      <width>101</width>
+      <height>101</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>14</pointsize>
+      <italic>false</italic>
+      <bold>false</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: rgb(0, 0, 127);
+font: 14pt &quot;Khmer OS Siemreap&quot;;
+border: none;
+background-color: rgb(250, 250, 250);
+border-radius: 3px;
+border : 0.5px solid rgb(0, 0, 0);</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+   <widget class="QLabel" name="qrdollar">
+    <property name="geometry">
+     <rect>
+      <x>132</x>
+      <y>414</y>
+      <width>101</width>
+      <height>101</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>14</pointsize>
+      <italic>false</italic>
+      <bold>false</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: rgb(0, 0, 127);
+font: 14pt &quot;Khmer OS Siemreap&quot;;
+border: none;
+background-color: rgb(250, 250, 250);
+border-radius: 3px;
+border : 0.5px solid rgb(0, 0, 0);</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+   <widget class="QLabel" name="tgrkhmer">
+    <property name="geometry">
+     <rect>
+      <x>34</x>
+      <y>512</y>
+      <width>81</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>11</pointsize>
+      <italic>false</italic>
+      <bold>false</bold>
+      <kerning>true</kerning>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel {
+	font: 11pt &quot;Khmer OS Siemreap&quot;;
+    border: none;
+	
+	color: rgb(0, 120, 0);
+	background-color: none;
+}</string>
+    </property>
+    <property name="lineWidth">
+     <number>0</number>
+    </property>
+    <property name="midLineWidth">
+     <number>0</number>
+    </property>
+    <property name="text">
+     <string>QR លុយខ្មែរ</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="tqrdollar">
+    <property name="geometry">
+     <rect>
+      <x>140</x>
+      <y>512</y>
+      <width>91</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>11</pointsize>
+      <italic>false</italic>
+      <bold>false</bold>
+      <kerning>true</kerning>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel {
+	font: 11pt &quot;Khmer OS Siemreap&quot;;
+    border: none;
+	
+	color: rgb(0, 120, 0);
+	background-color: none;
+}</string>
+    </property>
+    <property name="lineWidth">
+     <number>0</number>
+    </property>
+    <property name="midLineWidth">
+     <number>0</number>
+    </property>
+    <property name="text">
+     <string>QR លុយដុល្លា</string>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QFrame" name="frame_2">
+   <property name="geometry">
+    <rect>
+     <x>374</x>
+     <y>100</y>
+     <width>691</width>
+     <height>551</height>
+    </rect>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>691</width>
+     <height>551</height>
+    </size>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QFrame {
+	background-color: rgb(242, 242, 242);
+    border: 2px solid rgb(0, 85, 0);
+    border-radius: 5px;
+}</string>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::StyledPanel</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+   <widget class="QTableView" name="datatable">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>70</y>
+      <width>670</width>
+      <height>471</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+         <string notr="true">QTableView {
+    	background-color: rgb(255, 255, 255);
+        border: none;
+    }</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="totalname">
+    <property name="geometry">
+     <rect>
+      <x>12</x>
+      <y>12</y>
+      <width>145</width>
+      <height>48</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>12</pointsize>
+      <italic>false</italic>
+      <bold>false</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: rgb(0, 0, 127);
+font: 12pt &quot;Khmer OS Siemreap&quot;;
+border: none;
+background-color: rgb(255, 255, 127);
+border-radius: 3px;
+border : 0.5px solid rgb(0, 0, 0);</string>
+    </property>
+    <property name="text">
+     <string>ចំនួនភ្ញៀវ</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+   <widget class="QLabel" name="totalkhmer">
+    <property name="geometry">
+     <rect>
+      <x>167</x>
+      <y>12</y>
+      <width>201</width>
+      <height>48</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>12</pointsize>
+      <italic>false</italic>
+      <bold>false</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: rgb(0, 0, 127);
+font: 12pt &quot;Khmer OS Siemreap&quot;;
+border: none;
+background-color: rgb(170, 255, 255);
+border-radius: 3px;
+border : 0.5px solid rgb(0, 0, 0);</string>
+    </property>
+    <property name="text">
+     <string>លុយខ្មែរ </string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+   <widget class="QLabel" name="totaldollar">
+    <property name="geometry">
+     <rect>
+      <x>379</x>
+      <y>12</y>
+      <width>164</width>
+      <height>48</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>12</pointsize>
+      <italic>false</italic>
+      <bold>false</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: rgb(0, 0, 127);
+font: 12pt &quot;Khmer OS Siemreap&quot;;
+border: none;
+background-color: rgb(211, 215, 248);
+border-radius: 3px;
+border : 0.5px solid rgb(0, 0, 0);</string>
+    </property>
+    <property name="text">
+     <string>លុយដុល្លា</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+   <widget class="QLabel" name="toexcel">
+    <property name="geometry">
+     <rect>
+      <x>628</x>
+      <y>12</y>
+      <width>51</width>
+      <height>48</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>12</pointsize>
+      <italic>false</italic>
+      <bold>false</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: rgb(0, 0, 127);
+font: 12pt &quot;Khmer OS Siemreap&quot;;
+border: none;
+background-color: none;
+border-radius: 3px;
+border : 0.5px solid rgb(0, 0, 0);</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>excel.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+   <widget class="QLabel" name="topdf">
+    <property name="geometry">
+     <rect>
+      <x>571</x>
+      <y>12</y>
+      <width>51</width>
+      <height>48</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>12</pointsize>
+      <italic>false</italic>
+      <bold>false</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: rgb(0, 0, 127);
+font: 12pt &quot;Khmer OS Siemreap&quot;;
+border: none;
+background-color: none;
+border-radius: 3px;
+border : 0.5px solid rgb(0, 0, 0);</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>pdfpic.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+  </widget>
+ </widget>
+ <tabstops>
+  <tabstop>txtname</tabstop>
+  <tabstop>txtkhmer</tabstop>
+  <tabstop>txtdollar</tabstop>
+  <tabstop>txtaddress</tabstop>
+  <tabstop>txtother</tabstop>
+  <tabstop>btnadd</tabstop>
+ </tabstops>
+ <resources/>
+ <connections/>
+</ui>
